@@ -1,0 +1,27 @@
+mkdir workfolder
+cd workfolder
+git init
+git config --global user.email "ABC@abc.com"
+git config --global user.name "Mickey Mouse"
+touch README.md
+touch hello_world.py
+touch .gitignore
+git add .
+git status
+git commit -m "initial commit: setup a project"
+git remote add origin https://github.com/HawaiiChin/versioncontrol.git
+git remote -v
+git branch -M main
+git push -u origin main
+git add .
+git commit -m "Add feature"
+git push
+git checkout -b feature/features
+git add .
+git commit -m "implementation"
+git push -u origin feature/features
+git checkout main
+fit merge feature/features
+
+
+
